@@ -1,0 +1,188 @@
+body{
+    margin-top: 210px;
+    background: #f6f9fc;
+}
+
+
+#colegio-text {
+    color: white;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    font-weight: bold;
+    margin-left: -200px;  /* Esto mueve el texto a la izquierda */
+    margin-right: 200px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ea9ab2 !important;  /* Cambia el color al pasar el cursor */
+}
+
+.text-primary {
+    --bs-text-opacity: 1;
+    color: #ea9ab2 !important;
+    font-weight: bold;
+    font-size: 40px !important;
+}
+
+
+.navbar {
+    padding: 20px !important;  /* Ajusta el alto del navbar (arriba y abajo) */
+}
+
+
+.account-block {
+    padding: 0;
+    background-image: url(https://bootdey.com/img/Content/bg1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    position: relative;
+}
+.account-block .overlay {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.account-block .account-testimonial {
+    text-align: center;
+    color: #fff;
+    position: absolute;
+    margin: 0 auto;
+    padding: 0 1.75rem;
+    bottom: 3rem;
+    left: 0;
+    right: 0;
+}
+
+.text-theme {
+    color: #ea9ab2 !important;
+}
+
+.btn-theme {
+    background-color: #ea9ab2;
+    border-color: #ea9ab2;
+    color: #fff;
+}
+.btn-primary {
+    --bs-btn-bg: #ea9ab2 !important;
+}
+
+
+
+
+
+/* Estilo para el encabezado */
+h2 {
+    color: #ea9ab2 !important;
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-bottom: 20px;
+}
+
+/* Estilo para el formulario de búsqueda */
+.buscar-contenedor .buscar form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.buscar input[type="text"] {
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 25px;
+    border: 1px solid #ddd;
+}
+
+.boton input[type="submit"] {
+    background-color: #ea9ab2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.boton input[type="submit"]:hover {
+    background-color: #e0849c;
+}
+
+/* Estilo para la tabla */
+.table-container {
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    font-size: 1rem;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #333;
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Colores personalizados */
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #fff;
+}
+
+.table-bordered {
+    border: 1px solid #ddd;
+}
+
+.table-bordered th,
+.table-bordered td {
+    border: 1px solid #ddd;
+}
+
+table tbody tr td {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1366px) {
+    body {
+    margin-top: 20px;
+    }
+
+}

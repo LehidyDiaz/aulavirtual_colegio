@@ -1,0 +1,6 @@
+﻿username;password;firstname;lastname;email;city;country;course1;course2;course3;course4
+a_abarca_c;12345678;Abarca;Cardenas Danilo A.;a_abarca_c@example.com;Pisco;PE;Arte;Comunicación;Matemáticas;Personal Social
+a_aguirre_j;12345678;Aguirre;Jimenes Millet;a_aguirre_j@example.com;Pisco;PE;Arte;Comunicación;Matemáticas;Personal Social
+a_antón_r;12345678;Antón;Ramos Aslhey Kareli;a_antón_r@example.com;Pisco;PE;Arte;Comunicación;Matemáticas;Personal Social
+a_alejo_s;12345678;Alejo;Solis Gael;a_alejo_s@example.com;Pisco;PE;Arte;Comunicación;Matemáticas;Personal Social
+a_arteaga_a;12345678;Arteaga;Alejo Abigail Kataleya;a_arteaga_a@example.com;Pisco;PE;Arte;Comunicación;Matemáticas;Personal Social

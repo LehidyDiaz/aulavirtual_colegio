@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Redirigir a login si no estás autenticado
+RewriteCond %{REQUEST_URI} ^/$
+RewriteCond %{HTTP_COOKIE} !MoodleSession
+RewriteRule ^$ /login/index.php [L,R=301]

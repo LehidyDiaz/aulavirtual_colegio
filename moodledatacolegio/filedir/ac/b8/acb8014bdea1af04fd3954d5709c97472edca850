@@ -1,0 +1,3 @@
+﻿username;password;firstname;lastname;email;city;country;course1;course2;course3;course4;role_shortname
+a_abarca_c;12345678;Abarca;Cardenas Danilo A.;a_abarca_c@example.com;Pisco;PE;Arte;Comunicación;Matemáticas;Personal Social;student
+a_aguirre_j;12345678;Aguirre;Jimenes Millet;a_aguirre_j@example.com;Pisco;PE;Arte;Comunicación;Matemáticas;Personal Social;student

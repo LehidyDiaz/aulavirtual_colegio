@@ -1,0 +1,32 @@
+/* Estilo para las secciones con borde */
+.section-frame {
+  border: 2px solid #ea9ab2; /* Borde rosa alrededor de cada sección */
+  border-radius: 10px; /* Esquinas redondeadas */
+  padding: 20px; /* Espacio interno */
+  margin-bottom: 30px; /* Espacio entre las secciones */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1), 0 4px 15px rgba(234, 154, 178, 0.5); /* Sombra con efecto 3D */
+}
+
+
+/* Línea horizontal a los lados del título */
+.title-lines {
+  display: inline-block;
+  width: 45%;
+  height: 2px;
+  background-color: #ea9ab2;
+  vertical-align: middle;
+}
+
+/* Título en mayúsculas */
+h2 {
+  text-transform: uppercase; /* Convierte el texto a mayúsculas */
+  position: relative;
+  margin-bottom: 20px;
+}
+
+/* Efecto de agrandar la imagen al pasar el ratón */
+img:hover {
+  transform: scale(1.1); /* Agrandar la imagen */
+  transition: transform 0.3s ease-in-out;
+}
+

@@ -1,0 +1,876 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap');
+
+:root {
+    --brand: #ea9ab2;
+    --dark: #092032;
+    --body: #516171;
+    --border: rgba(0,0,0,0.08);
+    --shadow: 0px 6px 30px rgba(0, 0, 0, 0.08);
+    
+}
+
+body {
+    font-family: "Barlow", sans-serif;
+    color: var(--body);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+
+h1,h2,h3,h4,h5,h6,
+.display-1,.display-2,.display-3,.display-4 {
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.bg-cover {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+img {
+    width: 100%;
+}
+
+a {
+    color: var(--dark);
+    transition: all 0.4s ease;
+    font-weight: 500;
+}
+
+a:hover {
+    color: var(--brand);
+}
+
+section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.text-brand {
+    color: var(--brand) !important;
+}
+
+
+.hero-slider .owl-prev,
+.hero-slider .owl-next{
+    background-color: rgba(255, 255, 255, 0.3) !important;
+    width: 60px !important;
+    height: 60px !important;
+    display: block;
+    display: grid;
+    place-items: center;
+    color: #fff !important;
+    border-radius: 100px;
+    line-height: 0;
+    border-radius: 100px !important;
+    position: absolute;
+    top: 50%;
+    font-weight: 600 !important;
+    font-size: 12px !important;
+    transition: all 0.4s ease;
+    margin-top: -30px !important;
+}
+
+.owl-prev {
+    left: 0;
+}
+.owl-next {
+    right: 0;
+}
+
+.hero-slider .owl-prev:hover,
+.hero-slider .owl-next:hover {
+    background-color: var(--brand) !important; 
+}
+
+.owl-dot.active span{
+    background-color: var(--brand) !important;
+}
+
+
+ /* slide */
+.slide {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.slide1 {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(../img/bg_banner2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.slide2 {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(../img/bg_banner1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.slide-second {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(../img/bg_banner3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.slide .display-3 {
+    text-transform: uppercase;
+    color: #fff;
+}
+ 
+/* navbar */
+.top-nav {
+    background-color: #ea9ab2;
+    color: #fff;
+    padding: 20px;
+}
+
+.navbar {
+    box-shadow: var(--shadow);
+    padding: 20px;
+}
+
+.social-icons a {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.25);
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100px;
+}
+
+.social-icons a:hover {
+    background-color: #fff;
+    color: var(--brand);
+}
+.conditions-section{
+    margin: 20px 0;
+}
+.conditions-section a{
+    color: #fff;
+    margin: 0 10px;
+}
+
+.navbar .navbar-nav .nav-link {
+    color: var(--dark);
+    font-size: 0.9rem;
+    font-weight: bolder;
+}
+
+.navbar .navbar-nav .nav-link.active {
+    color: var(--brand);
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar-brand .dot {
+    color: var(--brand);
+}
+
+.btn {
+    padding: 8px 26px;
+    margin-right: -100px;
+}
+
+.btn-brand {
+    border-color: #ea9ab2;
+    background-color: #ea9ab2;
+    color: #fff;
+}
+
+.btn-brand:hover {
+    color: #fff;
+}
+.intro {margin-bottom: 36px;
+text-align: center;}
+
+.intro p {  
+    font-size: 20px;
+}
+.intro h6{
+    color: var(--brand);
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.intro h1 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.info-box {
+    align-items: center;
+    display: flex;
+}
+
+.info-box img {
+    width: 90px;
+}
+
+/*bienvenidos*/
+
+
+.petal {
+    position: absolute;
+    animation: float 5s ease-in-out infinite;
+    width: 100px; /* Ajusta el tamaño de los pétalos */
+}
+
+/* Pétalos superiores */
+.petal-left-top {
+    left: 0px;
+    top: 40%;
+}
+
+.petal-right-top {
+    right: 10%;
+    top: 40%;
+}
+
+/* Pétalos inferiores */
+.petal-left-bottom {
+    left: 15%;
+    bottom: 0;
+}
+
+.petal-right-bottom {
+    right: 10%;
+    bottom: -10%;
+    
+}
+
+#bienvenidos p.lead {
+    color: #333; 
+    line-height: 1.3; 
+    letter-spacing: 2px; 
+    margin-top: 50px; 
+    margin-bottom: 20px;
+    font-weight: 500; 
+}
+
+
+h2.mb-4 {
+    letter-spacing: 15px; 
+    font-weight: bold; 
+    font-size: 36px; 
+    text-align: center; 
+    margin: 20px 0; 
+}
+
+/* Estilo para las líneas debajo de BIENVENIDOS */
+.line-container hr {
+    border: none;
+    height: 8px; 
+    background-color: #e5bf02; 
+    width: 500px; 
+    margin: 2px auto; 
+}
+
+.line-container .line1 {
+    margin-top: 0; 
+}
+
+.line-container .line2 {
+    margin-top: 10px;
+    width: 600px;
+}
+
+
+@media (max-width: 450px) {
+    img.img-fluid {
+        width: 80px; 
+    }
+
+    /* Ajustar la posición de los pétalos para pantallas pequeñas */
+    .petal-left-top {
+        top: 30%; /* Ajustar según lo necesario */
+        left: -40px;
+    }
+
+    .petal-right-top {
+        top: 24%; /* Ajustar según lo necesario */
+        right: -1%;
+    }
+
+    .petal-left-bottom {
+        left: 5%;
+        bottom: -5%; /* Ajustar según lo necesario */
+    }
+
+    .petal-right-bottom {
+        right: 5%;
+        bottom: -5%;
+    }
+
+    /* Ajustes en el texto de bienvenida para pantallas pequeñas */
+    #bienvenidos p.lead {
+        font-size: 18px; 
+        margin-top: 30px;
+        margin-bottom: 15px;
+        letter-spacing: 1px; 
+        padding: 5px 10px; 
+    }
+
+    h2.mb-4 {
+        font-size: 28px; 
+        letter-spacing: 8px; 
+        margin: 10px 0; 
+    }
+
+    /* Ajustar las líneas debajo de "BIENVENIDOS" */
+    .line-container hr {
+        height: 6px; 
+        width: 200px; 
+    }
+
+    .line-container .line2 {
+        width: 230px;
+    }
+}
+
+
+/*nuestro colegio*/
+.line-vertical {
+    border: 0;
+    border-left: 5px solid #cf738e; 
+    height: 60px; 
+    margin: 0 auto; 
+    margin-top: -10px;
+    margin-left: 360px; 
+}
+.line-vertical-2 {
+    border: 0;
+    border-left: 5px solid #cf738e; 
+    height: 60px; 
+    margin-top: -10px; 
+    margin-left: -210px; 
+}
+.custom-h2 {
+    font-size: 32px;
+    font-weight: bolder;
+    text-transform: uppercase;
+    margin-bottom: 50px; 
+    letter-spacing: 6px;
+}
+
+.mb-5 {
+    margin-bottom: 40px;
+}
+
+.independent-img {
+    width: 85%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 90px;
+    margin-left: 140px; 
+    display: block; 
+}
+
+
+@media (max-width: 450px) {
+    .line-vertical, .line-vertical-2 {
+        margin-left: 18px;
+    }
+
+    .custom-h2 {
+        font-size: 26px;
+        white-space: nowrap;
+        margin-left: -30px;
+    }
+
+    .mb-5 {
+        margin-bottom: 20px; /* Reducir el margen inferior */
+    }
+
+    .independent-img {
+        margin-top: 40px; 
+        margin-left: 40px;
+    }
+}
+
+/* Asegurar que el contenedor tenga buen margen */
+#services {
+    background-image: url("../img/fondo-rectangulo.png"); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    padding: 250px 0; 
+    color: #fff; 
+}
+
+.intro-niveles h1 {
+    font-family: 'Arial', sans-serif; 
+    font-weight: bolder;
+    color: #61d7d1; 
+    text-shadow: 5px 2px 1px rgba(0, 0, 0, 0.99); 
+    letter-spacing: 10px; 
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 65px;
+}
+
+.intro-niveles p {
+    color: #333;
+    font-size: 18px; 
+    line-height: 1.6; 
+    letter-spacing: 2px; 
+    margin-top: 110px; 
+    max-width: 900px; 
+    
+
+}
+.service {
+    padding: 32px;
+    position: relative; 
+    text-align: center;
+    display: inline-block; 
+    width: 180%; 
+    margin: 0 150px; 
+}
+
+/* Estilos para el h5 en service */
+.service h5 {
+    margin-top: 0;
+    font-size: 56px; 
+    font-weight: bold;
+    position: absolute;
+    top: 60%; 
+    left: 25%; ; 
+    transform: translate(-50%, -50%); 
+    opacity: 0; 
+    color: #fff; 
+    transition: opacity 0.3s ease-in-out; 
+}
+
+/* Imagen principal para service */
+.service .service-img {
+    width: 75%; 
+    display: block;
+    transition: opacity 0.3s ease-in-out, filter 0.3s ease-in-out; 
+    margin: 0 auto; 
+    position: relative;
+    margin-top: 100px;
+    margin-left: -90px;
+
+
+}
+
+.service:hover .service-img {
+    filter: blur(5px);
+}
+
+.service:hover h5 {
+    opacity: 1; 
+}
+
+
+/* Estilos para el h5 en service1 */
+.service1 {
+    padding: 32px;
+    position: relative; 
+    text-align: center;
+    display: inline-block; 
+    width: 180%; 
+    margin: 0 150px; 
+}
+
+/* Estilo del h5 */
+.service1 h5 {
+    margin-top: 0;
+    font-size: 56px; 
+    font-weight: bold;
+    position: absolute;
+    top: 60%; 
+    left: -8%; 
+    transform: translate(-50%, -50%); 
+    opacity: 0; 
+    color: #fff; 
+    transition: opacity 0.3s ease-in-out; 
+}
+
+/* Imagen principal */
+.service1 .service1-img {
+    width: 75%; 
+    display: block;
+    transition: opacity 0.3s ease-in-out, filter 0.3s ease-in-out; 
+    margin: 0 auto; 
+    position: relative; 
+    margin-top: 100px;
+    margin-left: -300px;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.4); 
+
+}
+
+.service1:hover .service1-img {
+    filter: blur(5px);
+}
+
+.service1:hover h5 {
+    opacity: 1; 
+}
+
+@media (max-width: 450px) {
+    #services {
+        padding: 100px 0; 
+    }
+
+    .intro-niveles h1 {
+        font-size: 50px; 
+        letter-spacing: 5px; 
+    }
+
+    .intro-niveles p {
+        font-size: 14px; 
+        margin-top: 60px; 
+        max-width: 90%; 
+        margin-left: auto; 
+        margin-right: auto; 
+    }
+
+    .service, .service1 {
+        width: 90%; 
+        margin: 0 auto; 
+        display: block; 
+    }
+
+    .service h5, .service1 h5 {
+        font-size: 40px; 
+        top: 50%; 
+        left: 50%; 
+        transform: translate(-50%, -50%); 
+    }
+
+    .service .service-img, .service1 .service1-img {
+        width: 120%; 
+        margin-top: 50px;
+        margin-left: -25px; 
+    }
+}
+
+/*GALERIA*/
+
+/* Contenedor para las ondas sobre el título "GALERIA" */
+.waves-container {
+    position: relative;
+    width: 100%;
+    z-index: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: -30px;
+}
+
+/* Contenedor de ondas que sobresale del contenedor principal */
+.waves-container {
+    position: relative;
+    width: 100%;
+    z-index: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 90px; 
+    margin-top: -60px;
+}
+
+/* Estilo para las imágenes de ondas */
+.wave {
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    display: block;
+    max-width: 100%;
+}
+
+/* Posiciona la primera ola */
+.wave1 {
+    top: -120px;
+    left: 0;
+}
+
+/* Posiciona la segunda ola (más entrelazada) */
+.wave2 {
+    top: -120px; 
+    right: 0;
+
+}
+
+
+
+.custom-heading {
+    font-family: 'Inter', sans-serif; 
+    font-size: 70px; 
+    font-weight: 700; 
+    color: #1A4772;
+    text-align: center; 
+    letter-spacing: 30px; 
+    margin-top: 40px; 
+    margin-bottom: 20px;
+    text-shadow: -2px -5px 3px rgba(14, 27, 148, 0.6); 
+}
+
+.project {
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.project h6 {
+    font-weight: 400;
+}
+
+.project h6::before {
+    content: "";
+    height: 2px;
+    width: 30px;
+    display: inline-block;
+    background: var(--brand);
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+
+.project .overlay {
+    width: 100%;
+    height: 220px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.project .content {
+    position: absolute;
+    left: 10%;
+    bottom: 10%
+}
+
+.project h2,
+.project h6 {
+    color: #fff;
+}
+
+@media (max-width: 450px) {
+    .custom-heading {
+        font-size: 35px; 
+        letter-spacing: 15px; 
+        margin-left: 25px;
+    }
+}
+
+
+/*requisitos de matricula*/
+.blog-post {
+    position: relative;
+    background-color: #fff;
+    box-shadow: 4px 0px 10px rgba(0, 0, 0, 0.5); /* Sombra solo al lado derecho */
+    margin-top: 100px;
+    height: 500px;
+}
+.row {
+    justify-content: center; /* Centra los elementos en la fila */
+}
+
+.row .col-md-4 {
+    margin: 0 55px; /* Aplica margen a la izquierda y derecha de cada columna */
+}
+
+.blog-post .content {
+    padding: 32px;
+    
+}
+
+.custom-blog {
+    font-size: 38.33px;
+    line-height: 40.71px;
+    text-align: center;
+}
+
+.blog-post a {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: var(--brand);
+    padding: 2px 12px;
+    border-radius: 100px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.blog-post small {
+    text-transform: uppercase;
+    color: var(--brand);
+    text-decoration: underline;
+    
+}
+.text-center {
+    text-align: center;
+}
+
+.requirements-list {
+    list-style-type: none; /* Ruta a la imagen personalizada */
+    padding-left: 80px;
+    text-align: left; 
+    color: #333;
+    font-size: 18px;
+    margin-top: -210px;
+}
+
+.requirements-list li {
+    margin-bottom: 10px; /* Espacio entre los elementos de la lista */
+}
+
+.bullet-img {
+    width: 50px; /* Ajusta el tamaño de la imagen de viñeta */
+    margin-right: 250px; /* Espacio entre la imagen y la lista */
+    margin-top: -15px;
+}
+
+/*profesores y director*/
+.team-member {
+    text-align: center;
+}
+
+.team-member .image{
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.team-member .overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: -10%;
+    background-color: rgba(255, 77, 41, 0.7);
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.team-member h5 {
+    margin-top: 16px;
+    margin-bottom: 4px;
+}
+
+.team-member .social-icons {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.team-member .social-icons a {
+    width: 40px;
+    height: 40px;
+}
+
+.team-member:hover .social-icons {
+    top: 50%;
+    opacity: 1;
+}
+
+.team-member:hover .overlay {
+    top: 0%;
+    opacity: 1;
+}
+
+
+
+footer {
+    background:  url(../img/footer.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+footer .footer-top {
+    padding-top: 80px;
+    padding-bottom: 40px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+footer .navbar-brand {
+    color: #fff;
+}
+
+footer p {
+    color: #ADB3B9;
+}
+
+footer .social-icons a {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.libro-reclam {
+    color: #fff;
+
+}
+
+.loader {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    z-index: 99999;
+    position: fixed;
+    left: 0;
+    right: 0;
+}
+
+
+input.form-control {
+    border-color: transparent;
+    height: 44px;
+}
+
+.form-control {
+    background-color: rgba(0, 0, 0, 0.04);
+    border-color: rgba(0, 0, 0, 0.04);;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--brand);
+}
+
+.btn-custom {
+    background-color: #ea9ab2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    margin-right: 1px;
+}
+
+.btn-custom:hover {
+    background-color: #d88ca1;
+    color: white;
+    text-decoration: none;
+}

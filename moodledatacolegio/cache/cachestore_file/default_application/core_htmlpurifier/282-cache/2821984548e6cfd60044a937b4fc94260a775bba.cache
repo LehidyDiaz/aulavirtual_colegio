@@ -1,0 +1,2 @@
+s:394:"<p>El archivo CSV debe contener un encabezado y campos para identificar los grupos, la hora y las fechas de sesiones a crear. <br />La siguiente página tras la subida del archivo le mostrará ejemplos de todos los campos a los que usted puede mapear sus propios cambpos. <br />Ejemplo :<br />groups;sessiondate;from;to<br />grupoA:05-10-2022;13:00;14:00<br />grupoB;05-10-2022;14:00;15:00</p>
+";
